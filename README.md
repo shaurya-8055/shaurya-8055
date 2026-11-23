@@ -49,7 +49,29 @@ Frontend on a production Flutter travel app: 395 Dart files across 8 feature mod
 
 3-Star on CodeChef (1613 peak, top 2.5% in Starters 169) · mentored 5 juniors and led workshops for 30+ students · ServiceNow CSA & CAD certified
 
+### Featured repositories
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shaurya-8055&show_icons=true&theme=tokyonight&hide=issues&count_private=true" width="400"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shaurya-8055&theme=tokyonight" width="400"/>
+  <a href="https://github.com/shaurya-8055/snapfloat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya-8055&repo=snapfloat&theme=tokyonight&hide_border=true" alt="SnapFloat"/></a>
+  <a href="https://github.com/shaurya-8055/QUICKGO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya-8055&repo=QUICKGO&theme=tokyonight&hide_border=true" alt="QuickGo"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/shaurya-8055/army-medicine-supplier"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya-8055&repo=army-medicine-supplier&theme=tokyonight&hide_border=true" alt="Army Medicine Supplier"/></a>
+  <a href="https://github.com/shaurya-8055/diabetic-retinopathy-grading"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya-8055&repo=diabetic-retinopathy-grading&theme=tokyonight&hide_border=true" alt="Diabetic Retinopathy Grading"/></a>
+</p>
+
+### GitHub at a glance
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaurya-8055&layout=compact&theme=tokyonight&langs_count=8&hide=html,css&card_width=360" alt="Top languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shaurya-8055&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues&rank_icon=github" alt="GitHub stats"/>
+</p>
+
+<p align="center">
+  <img height="160" src="https://streak-stats.demolab.com/?user=shaurya-8055&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shaurya-8055&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity"/>
 </p>
