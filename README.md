@@ -101,15 +101,14 @@ Grading retinal images by severity with an ordinal ViT-B/16 + ResNet-50 ensemble
 
 ## `~/stack`
 
-<p>
-  <b>mobile</b>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase&theme=dark" alt="Flutter, Dart, Android Studio, Firebase"/><br/>
-  <b>web</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind&theme=dark" alt="TypeScript, Next.js, React, Tailwind"/><br/>
-  <b>backend</b>&nbsp;<img src="https://skillicons.dev/icons?i=go,nodejs,nestjs,python,django&theme=dark" alt="Go, Node.js, NestJS, Python, Django"/><br/>
-  <b>data</b>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,redis&theme=dark" alt="PostgreSQL, Prisma, MongoDB, Redis"/><br/>
-  <b>infra</b>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=docker,aws,gcp,githubactions,linux&theme=dark" alt="Docker, AWS, GCP, GitHub Actions, Linux"/>
-</p>
-
-Also: gRPC, Protocol Buffers, Pub/Sub, Socket.IO, BullMQ, Riverpod, Drift/SQLite, Sentry.
+<table>
+<tr><td align="right"><code>mobile</code></td><td><img height="40" src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase&theme=dark" alt="Flutter, Dart, Android Studio, Firebase"/></td></tr>
+<tr><td align="right"><code>web</code></td><td><img height="40" src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind&theme=dark" alt="TypeScript, Next.js, React, Tailwind"/></td></tr>
+<tr><td align="right"><code>backend</code></td><td><img height="40" src="https://skillicons.dev/icons?i=go,nodejs,nestjs,python,django&theme=dark" alt="Go, Node.js, NestJS, Python, Django"/></td></tr>
+<tr><td align="right"><code>data</code></td><td><img height="40" src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,redis&theme=dark" alt="PostgreSQL, Prisma, MongoDB, Redis"/></td></tr>
+<tr><td align="right"><code>infra</code></td><td><img height="40" src="https://skillicons.dev/icons?i=docker,aws,gcp,githubactions,linux&theme=dark" alt="Docker, AWS, GCP, GitHub Actions, Linux"/></td></tr>
+<tr><td align="right"><code>also</code></td><td><code>gRPC</code> <code>Protobuf</code> <code>Pub/Sub</code> <code>Socket.IO</code> <code>BullMQ</code> <code>Riverpod</code> <code>Drift/SQLite</code> <code>Sentry</code></td></tr>
+</table>
 
 ## `~/achievements`
 
