@@ -112,10 +112,16 @@ Grading retinal images by severity with an ordinal ViT-B/16 + ResNet-50 ensemble
 
 ## `~/achievements`
 
-- **CodeChef 3★**, peak rating 1613 (top 2.5% in Starters 169)
-- **Smart India Hackathon 2025**: led Team QBIT (6 members) on Telemed
-- **ServiceNow** Certified System Administrator and Certified Application Developer · **Cisco** Introduction to Cybersecurity
-- Mentored 5 juniors and ran workshops for 30+ students
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://www.codechef.com/users/shaurya_8055"><img src="https://img.shields.io/badge/CodeChef-3%E2%98%85-8b5a2b?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0d1117" alt="CodeChef 3 star"/></a><br/><b>peak rating 1613</b><br/><sub>top 2.5% in Starters 169</sub></td>
+<td align="center" width="50%"><a href="https://github.com/SIH2025PS18/QBIT012025"><img src="https://img.shields.io/badge/SIH-2025-f0883e?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0d1117" alt="Smart India Hackathon 2025"/></a><br/><b>team lead, Team QBIT (6)</b><br/><sub>built Telemed for 173 villages around Nabha</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="https://img.shields.io/badge/ServiceNow-CSA%20%C2%B7%20CAD-62d84e?style=for-the-badge&logo=servicenow&logoColor=white&labelColor=0d1117" alt="ServiceNow CSA and CAD"/><br/><b>2 ServiceNow certifications</b><br/><sub>Certified System Administrator · Certified Application Developer</sub></td>
+<td align="center" width="50%"><img src="https://img.shields.io/badge/mentor-30%2B%20students-58a6ff?style=for-the-badge&logo=googleclassroom&logoColor=white&labelColor=0d1117" alt="Mentor"/><br/><b>mentored 5 juniors</b><br/><sub>ran workshops for 30+ students · Cisco Introduction to Cybersecurity</sub></td>
+</tr>
+</table>
 
 ## `~/activity`
 
