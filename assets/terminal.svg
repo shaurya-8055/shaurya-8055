@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Terminal: shaurya shakya, software engineer, CSE at IIIT Bhagalpur 2027; SWE intern at Travafa, founder of Army Medicine Supplier; shipped SynClock, SnapFloat, Army Medicine Supplier, travafa.com">
+  <defs>
+    <linearGradient id="bar" x1="0" x2="1">
+      <stop offset="0" stop-color="#161b22"/>
+      <stop offset="1" stop-color="#1c2230"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="0" y="80" height="30" width="0"><animate attributeName="width" from="0" to="900" begin="0.4s" dur="0.9s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="0" y="146" height="30" width="0"><animate attributeName="width" from="0" to="900" begin="2.0s" dur="0.9s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c5"><rect x="0" y="212" height="30" width="0"><animate attributeName="width" from="0" to="900" begin="3.6s" dur="0.9s" fill="freeze"/></rect></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 16px; fill: #c9d1d9; }
+    .p { fill: #3fb950; font-weight: 700; }
+    .d { fill: #58a6ff; }
+    .c { fill: #8b949e; }
+    .h { fill: #f0883e; font-weight: 700; }
+    .t { font-size: 13px; fill: #8b949e; }
+  </style>
+
+  <rect x="1" y="1" width="898" height="298" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M1 13 a12 12 0 0 1 12 -12 h874 a12 12 0 0 1 12 12 v27 h-898 z" fill="url(#bar)"/>
+  <line x1="1" y1="40" x2="899" y2="40" stroke="#30363d" stroke-width="1"/>
+  <circle cx="26" cy="21" r="6.5" fill="#ff5f57"/>
+  <circle cx="48" cy="21" r="6.5" fill="#febc2e"/>
+  <circle cx="70" cy="21" r="6.5" fill="#28c840"/>
+  <text class="t" x="450" y="26" text-anchor="middle">shaurya@iiitbh: ~ — zsh</text>
+
+  <g clip-path="url(#c1)"><text x="28" y="100"><tspan class="p">➜</tspan> <tspan class="d">~</tspan> whoami</text></g>
+  <text x="28" y="128" opacity="0">Shaurya Shakya <tspan class="c">·</tspan> software engineer <tspan class="c">·</tspan> CSE @ IIIT Bhagalpur <tspan class="h">'27</tspan><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur="0.2s" fill="freeze"/></text>
+
+  <g clip-path="url(#c3)"><text x="28" y="166"><tspan class="p">➜</tspan> <tspan class="d">~</tspan> cat now.md</text></g>
+  <text x="28" y="194" opacity="0">SWE intern @ <tspan class="h">Travafa</tspan> <tspan class="c">·</tspan> founder @ <tspan class="h">Army Medicine Supplier</tspan> <tspan class="c">·</tspan> open source<animate attributeName="opacity" from="0" to="1" begin="3.1s" dur="0.2s" fill="freeze"/></text>
+
+  <g clip-path="url(#c5)"><text x="28" y="232"><tspan class="p">➜</tspan> <tspan class="d">~</tspan> ls shipped/</text></g>
+  <text x="28" y="260" opacity="0"><tspan class="d">synclock/</tspan>  <tspan class="d">snapfloat/</tspan>  <tspan class="d">army-medicine-supplier/</tspan>  <tspan class="d">travafa.com/</tspan><animate attributeName="opacity" from="0" to="1" begin="4.7s" dur="0.2s" fill="freeze"/></text>
+
+  <g opacity="0">
+    <text x="28" y="288"><tspan class="p">➜</tspan> <tspan class="d">~</tspan></text>
+    <rect x="62" y="275" width="10" height="17" fill="#c9d1d9"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect>
+    <animate attributeName="opacity" from="0" to="1" begin="5.0s" dur="0.1s" fill="freeze"/>
+  </g>
+</svg>

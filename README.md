@@ -1,77 +1,130 @@
-<h1 align="center">Shaurya Shakya</h1>
-
 <p align="center">
-  Flutter developer · CSE undergrad at IIIT Bhagalpur (2027) · building production mobile and full-stack systems
+  <img src="assets/terminal.svg" width="100%" alt="Shaurya Shakya: software engineer, CSE at IIIT Bhagalpur 2027. SWE intern at Travafa, founder of Army Medicine Supplier."/>
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="320" alt="coding-gif"/>
+  <a href="https://shaurya-8055.github.io/"><img src="https://img.shields.io/badge/portfolio-shaurya--8055.github.io-f0883e?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1117" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/shaurya-shakya8055"><img src="https://img.shields.io/badge/linkedin-shaurya--shakya8055-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/></a>
+  <a href="mailto:iiitianshauryashakya8055@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-3fb950?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"/></a>
+  <a href="https://www.codechef.com/users/shaurya_8055"><img src="https://img.shields.io/badge/codechef-3%E2%98%85%20%C2%B7%201613-8b5a2b?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0d1117" alt="CodeChef 3 star, peak 1613"/></a>
 </p>
 
-<p align="center">
-  <a href="https://shaurya-8055.github.io/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/shaurya-shakya8055">LinkedIn</a> ·
-  <a href="mailto:iiitianshauryashakya8055@gmail.com">Email</a>
+## `~/now`
+
+**Software Engineer Intern @ [Travafa](https://travafa.com)** (Pirtztel Technologies) · Dec 2025 → present · remote
+
+```text
+682 commits · 8 repos · Next.js web + Flutter app + Django + Go services
+```
+
+- **travafa.com** (Next.js, React): built Explore, Profile, trip chat, AI and manual trip creation, itineraries and Group Travel, plus the interactive **3D globe** with route arcs, journal pins and lit countries
+- **Flutter app** (Play Store + App Store): shipped the read-only **offline layer**, then rebuilt its sync on bounded concurrency after it tripped the server's rate limiter; manual trip planning with Google Places; live-tracking map that groups people standing together into one multi-face pin; P0 fixes across three QA rounds
+- **Payment service** (Go): built the core of a shared service for Razorpay: authenticated **gRPC** with protobuf, webhook signature verification and a **transactional outbox** on GCP Pub/Sub (~7.6K hand-written lines)
+- **Wallet ledger**: audited it and closed two money-correctness bugs before release, including a refund that could double-credit an order
+
+## `~/projects`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [SynClock](https://github.com/shaurya-8055/synclock-app)
+<a href="https://play.google.com/store/apps/details?id=com.synclock.app"><img src="https://img.shields.io/badge/live-Google%20Play-3fb950?style=flat-square&logo=googleplay&logoColor=white" alt="Live on Google Play"/></a>
+
+Reminders you type or say in English or Hindi. They ring on time even offline, and you can share them with family or a team and see when they're done.
+
+`Flutter` `Riverpod` `NestJS` `libSQL` `Gemini` `FCM`
+
+</td>
+<td width="50%" valign="top">
+
+### [Army Medicine Supplier](https://armymedicinesupplier.in)
+<a href="https://armymedicinesupplier.in"><img src="https://img.shields.io/badge/live-armymedicinesupplier.in-3fb950?style=flat-square" alt="Live site"/></a> <img src="https://img.shields.io/badge/role-founder-f0883e?style=flat-square" alt="Founder"/>
+
+Live e-pharmacy for ECHS families: a 15-state order lifecycle, Razorpay and cash on delivery, real-time pharmacist chat, English and Hindi.
+
+`Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `BullMQ` `AWS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [SnapFloat](https://github.com/shaurya-8055/snapfloat)
+<img src="https://img.shields.io/github/stars/shaurya-8055/snapfloat?style=flat-square&label=stars&color=58a6ff" alt="Stars"/> <img src="https://img.shields.io/badge/open%20source-MIT-58a6ff?style=flat-square" alt="Open source"/>
+
+Screenshots that float, then disappear, on Linux and Windows. Markup, private-info blur, OCR, QR codes, scrolling capture and screen recording. Runs on GNOME Wayland through a small Shell extension.
+
+`Python` `GNOME Shell` `AppImage` `Scoop`
+
+</td>
+<td width="50%" valign="top">
+
+### [Telemed](https://github.com/SIH2025PS18/QBIT012025) · Smart India Hackathon 2025
+<img src="https://img.shields.io/badge/role-team%20lead%20(6)-f0883e?style=flat-square" alt="Team lead of 6"/>
+
+Multilingual telemedicine for 173 villages around Nabha: offline-first Flutter patient app, React doctor and pharmacy dashboards, WebRTC video consults.
+
+`Flutter` `SQLite` `React` `Node.js` `MongoDB` `WebRTC`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [QuickGo](https://github.com/shaurya-8055/QUICKGO)
+
+Three Flutter apps (customer, worker, admin) on one backend, with role-based JWT auth, OTP sign-in, Stripe payments and push notifications.
+
+`Flutter` `Node.js` `Express` `MongoDB` `Stripe`
+
+</td>
+<td width="50%" valign="top">
+
+### [Diabetic Retinopathy Grading](https://github.com/shaurya-8055/diabetic-retinopathy-grading)
+<img src="https://img.shields.io/badge/team-of%204-8b949e?style=flat-square" alt="Team of 4"/>
+
+Grading retinal images by severity with an ordinal ViT-B/16 + ResNet-50 ensemble, trained on Kaggle's free tier.
+
+`PyTorch` `ViT` `ResNet` `Kaggle`
+
+</td>
+</tr>
+</table>
+
+## `~/open-source`
+
+| Pull request | Project | Status |
+|---|---|---|
+| [Prefer an exact locale match over a broader one](https://github.com/aissat/easy_localization/pull/793) | easy_localization (Flutter i18n) | <img src="https://img.shields.io/github/pulls/detail/state/aissat/easy_localization/793?style=flat-square&label=" alt="PR state"/> |
+| [Keep English (UK) after restarting the app](https://github.com/immich-app/immich/pull/34071) | Immich (self-hosted photos) | <img src="https://img.shields.io/github/pulls/detail/state/immich-app/immich/34071?style=flat-square&label=" alt="PR state"/> |
+
+## `~/stack`
+
+<p>
+  <b>mobile</b>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase&theme=dark" alt="Flutter, Dart, Android Studio, Firebase"/><br/>
+  <b>web</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind&theme=dark" alt="TypeScript, Next.js, React, Tailwind"/><br/>
+  <b>backend</b>&nbsp;<img src="https://skillicons.dev/icons?i=go,nodejs,nestjs,python,django&theme=dark" alt="Go, Node.js, NestJS, Python, Django"/><br/>
+  <b>data</b>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,redis&theme=dark" alt="PostgreSQL, Prisma, MongoDB, Redis"/><br/>
+  <b>infra</b>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=docker,aws,gcp,githubactions,linux&theme=dark" alt="Docker, AWS, GCP, GitHub Actions, Linux"/>
 </p>
 
----
+Also: gRPC, Protocol Buffers, Pub/Sub, Socket.IO, BullMQ, Riverpod, Drift/SQLite, Sentry.
 
-### What I'm doing now
+## `~/achievements`
 
-**Software Engineer Intern @ [Travafa](https://travafa.com)** (Pirtztel Technologies) — Dec 2025 → present
+- **CodeChef 3★**, peak rating 1613 (top 2.5% in Starters 169)
+- **Smart India Hackathon 2025**: led Team QBIT (6 members) on Telemed
+- **ServiceNow** Certified System Administrator and Certified Application Developer · **Cisco** Introduction to Cybersecurity
+- Mentored 5 juniors and ran workshops for 30+ students
 
-Frontend on a production Flutter travel app: 395 Dart files across 8 feature modules in 6 weeks.
+## `~/activity`
 
-- Shipped the app's **read-only offline layer** — local cache, connectivity seeding, write-gating across every trip mutation, offline pack download, sync progress — then fixed sync tripping the server rate limiter
-- Built **manual trip planning** in the itinerary UI: days-per-destination with a preview before apply, activity creation backed by Google Places
-- Cleared launch-blocking **P0 defects** across three QA rounds: cold-start deep links, guest-gating holes, unreachable error branches, a live-tracking bug collapsing co-located users into one map pin
-- Wrote the **payment-service in Go** from scratch — 96 files, ~11K LOC: protobuf codegen, Razorpay signature verification, a transactional outbox worker on Pub/Sub, an authenticated gRPC server
-
-### Things I've built
-
-<img src="synclock.png" width="18" align="top" alt=""> **[SynClock](https://github.com/shaurya-8055/synclock-app)** — offline-first Flutter reminder app (Riverpod, Hive): plain-English scheduling parsed on-device with a Gemini fallback, voice input and TTS in Hindi and English, FCM + AlarmManager exact alarms, shared family/team reminders. NestJS API on Oracle Cloud with SQLite/libSQL (Turso), deployed via GitHub Actions. *Distributed as a direct APK.*
-
-**[SnapFloat](https://github.com/shaurya-8055/snapfloat)** — open-source desktop screenshot tool for Linux and Windows: floating thumbnail, markup with private-info blur, OCR, QR, scrolling capture and screen recording. GNOME Shell extension; ships as an installer, AppImage and Scoop package.
-
-**[Army Medicine Supplier](https://armymedicinesupplier.in)** — live e-pharmacy and delivery platform for ECHS beneficiaries. Next.js + NestJS + PostgreSQL on AWS, 5 JWT-secured roles, a 15-state order lifecycle with Razorpay and cash on delivery, real-time pharmacist chat on Socket.IO, Redis and BullMQ. Founder.
-
-**[Telemed](https://github.com/SIH2025PS18/QBIT012025)** — Smart India Hackathon 2025, Team QBIT. Multilingual Flutter patient app with offline SQLite for 173 villages in Nabha, React doctor and pharmacy dashboards, Node.js + MongoDB backend, WebRTC consults. Led a 6-member team to 4th of 58 in the IIIT Bhagalpur qualifier, 6th overall.
-
-**[QuickGo](https://github.com/shaurya-8055/QUICKGO)** — three Flutter clients (customer, worker, admin) on a Node.js/Express + MongoDB backend. JWT role-based auth, Twilio OTP, email OTP sign-in, Stripe payments, OneSignal push.
-
-### Stack
-
-**Mobile** Flutter · Dart · Riverpod · go_router · Drift/SQLite · Firebase · FCM · Google Places & Maps · offline-first sync<br>
-**Web & backend** TypeScript · Next.js · React · Node.js · NestJS · Express · Go · PostgreSQL · Prisma · MongoDB · Redis<br>
-**Infra** Docker · AWS (EC2, RDS, S3, CDK) · Oracle Cloud · GitHub Actions · GCP Pub/Sub · gRPC · Protocol Buffers · Socket.IO · BullMQ · Sentry
-
-### Also
-
-3-Star on CodeChef (1613 peak, top 2.5% in Starters 169) · mentored 5 juniors and led workshops for 30+ students · ServiceNow CSA & CAD certified
-
-### Featured repositories
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaurya-8055/shaurya-8055/output/github-snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/shaurya-8055/shaurya-8055/output/github-snake.svg" alt="Contribution graph being eaten by a snake"/>
+</picture>
 
 <p align="center">
-  <a href="https://github.com/shaurya-8055/snapfloat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya-8055&repo=snapfloat&theme=tokyonight&hide_border=true" alt="SnapFloat"/></a>
-  <a href="https://github.com/shaurya-8055/QUICKGO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya-8055&repo=QUICKGO&theme=tokyonight&hide_border=true" alt="QuickGo"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/shaurya-8055/army-medicine-supplier"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya-8055&repo=army-medicine-supplier&theme=tokyonight&hide_border=true" alt="Army Medicine Supplier"/></a>
-  <a href="https://github.com/shaurya-8055/diabetic-retinopathy-grading"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shaurya-8055&repo=diabetic-retinopathy-grading&theme=tokyonight&hide_border=true" alt="Diabetic Retinopathy Grading"/></a>
-</p>
-
-### GitHub at a glance
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaurya-8055&layout=compact&theme=tokyonight&langs_count=8&hide=html,css&card_width=360" alt="Top languages"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shaurya-8055&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues&rank_icon=github" alt="GitHub stats"/>
-</p>
-
-<p align="center">
-  <img height="160" src="https://streak-stats.demolab.com/?user=shaurya-8055&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shaurya-8055&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity"/>
+  <img height="150" src="https://streak-stats.demolab.com/?user=shaurya-8055&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
 </p>
