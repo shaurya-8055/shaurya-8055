@@ -94,10 +94,12 @@ Grading retinal images by severity with an ordinal ViT-B/16 + ResNet-50 ensemble
 
 ## `~/open-source`
 
-| Pull request | Project | Status |
+| Contribution | Project | Status |
 |---|---|---|
 | [Prefer an exact locale match over a broader one](https://github.com/aissat/easy_localization/pull/793) | easy_localization (Flutter i18n) | <img src="https://img.shields.io/github/pulls/detail/state/aissat/easy_localization/793?style=flat-square&label=" alt="PR state"/> |
 | [Keep English (UK) after restarting the app](https://github.com/immich-app/immich/pull/34071) | Immich (self-hosted photos) | <img src="https://img.shields.io/github/pulls/detail/state/immich-app/immich/34071?style=flat-square&label=" alt="PR state"/> |
+| [Add SnapFloat to winget](https://github.com/microsoft/winget-pkgs/pull/455524) | Windows Package Manager | <img src="https://img.shields.io/github/pulls/detail/state/microsoft/winget-pkgs/455524?style=flat-square&label=" alt="PR state"/> |
+| Search, dark mode and multi-language for [wallpaper_app](https://github.com/OPCODE-Open-Spring-Fest/wallpaper_app/pulls?q=is%3Apr+author%3Ashaurya-8055+is%3Amerged); game physics for [flappy](https://github.com/OPCODE-Open-Spring-Fest/flappy/pull/19) | Open Spring Fest 2025 | <img src="https://img.shields.io/badge/5%20merged-8957e5?style=flat-square" alt="5 merged"/> |
 
 ## `~/stack`
 
