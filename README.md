@@ -41,7 +41,7 @@ Reminders you type or say in English or Hindi. They ring on time even offline, a
 ### [Army Medicine Supplier](https://armymedicinesupplier.in)
 <a href="https://armymedicinesupplier.in"><img src="https://img.shields.io/badge/live-armymedicinesupplier.in-3fb950?style=flat-square" alt="Live site"/></a> <img src="https://img.shields.io/badge/role-founder-f0883e?style=flat-square" alt="Founder"/>
 
-Live e-pharmacy for ECHS families: a 15-state order lifecycle, Razorpay and cash on delivery, real-time pharmacist chat, English and Hindi.
+Live e-pharmacy for ECHS families: a 15-state order lifecycle, Razorpay and cash on delivery, pharmacist chat on every order, English and Hindi.
 
 `Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `BullMQ` `AWS`
 
