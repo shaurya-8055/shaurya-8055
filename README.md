@@ -43,7 +43,7 @@ Reminders you type or say in English or Hindi. They ring on time even offline, a
 
 Live e-pharmacy for ECHS families: a 15-state order lifecycle, Razorpay and cash on delivery, pharmacist chat on every order, English and Hindi.
 
-`Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `BullMQ` `AWS`
+`Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `BullMQ` `Oracle Cloud`
 
 </td>
 </tr>
@@ -87,6 +87,18 @@ Three Flutter apps (customer, worker, admin) on one backend, with role-based JWT
 Grading retinal images by severity with an ordinal ViT-B/16 + ResNet-50 ensemble, trained on Kaggle's free tier.
 
 `PyTorch` `ViT` `ResNet` `Kaggle`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Shopfront](https://github.com/shaurya-8055/shopfront)
+<a href="https://poojabookdipo.armymedicinesupplier.in"><img src="https://img.shields.io/badge/live-poojabookdipo-3fb950?style=flat-square" alt="Live site"/></a>
+
+Catalogue and price display for my family's shop: a Go API with 36 routes and 159 Go tests, and a native Android app that works offline.
+
+`Go` `SQLite` `Kotlin` `Jetpack Compose` `Room` `WorkManager`
 
 </td>
 </tr>
